@@ -1,11 +1,22 @@
 ---
 layout: default
 title: Projects · Sara Elzayat
-description: Projects by Sara Elzayat: AI coding agent workflows, Kubernetes operators, infrastructure and tooling.
+description: "Projects by Sara Elzayat: a self-hosted AI platform, AI coding agent workflows, Kubernetes operators, infrastructure and tooling."
 ---
 
 <div class="projects">
   <h1>Projects</h1>
+
+  <div class="card">
+    <h3><a href="https://github.com/sarataha/underdog">underdog</a></h3>
+    <p>
+      A self-hosted AI platform on one AMD MI300X and the experiments run on it. A fine-tuned
+      4B model served by vLLM behind a LiteLLM gateway with Claude as fallback, deployed by Flux
+      from signed artifacts. Experiments so far: fine-tuning against Claude, training on Claude's
+      labels, a load test, and BF16 against FP8 for a 27B model.
+    </p>
+    <p class="stack">Kubernetes · vLLM · LiteLLM · Flux · Kyverno · Cosign · ROCm</p>
+  </div>
 
   <div class="card">
     <h3><a href="https://github.com/sarataha/warmrunners">warmrunners</a></h3>
