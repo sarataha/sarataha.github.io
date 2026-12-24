@@ -5,7 +5,7 @@ date: 2026-12-24
 description: "After a clean Velero restore, agent-sandbox bound agents to empty sandboxes and KubeRay reran finished jobs. Both kept a fact only where a backup doesn't."
 ---
 
-I restored two Kubernetes AI projects from a Velero backup. In [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox), agents came back `Ready` and bound to empty sandboxes. In [KubeRay](https://github.com/kuberay-project/kuberay), finished training jobs ran again. Both restores finished as `Completed` with no errors.
+The restore was `Completed`, the agents were `Ready`, and their sandboxes were empty. That was [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox). In [KubeRay](https://github.com/kuberay-project/kuberay), the same kind of restore ran finished training jobs a second time. Velero reported no errors for either.
 
 Velero drops owner references and UIDs, and leaves `status` out unless you ask for it. A controller that can work those out again from the cluster survives that. These two had each stored a fact that existed nowhere else.
 
